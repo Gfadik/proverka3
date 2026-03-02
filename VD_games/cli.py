@@ -1,5 +1,5 @@
 import prompt
-
+x = 10
 
 
 
